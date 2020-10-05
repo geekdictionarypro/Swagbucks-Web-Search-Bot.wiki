@@ -27,5 +27,7 @@ To get the file path, there are two ways. However, first make sure that the file
 2. Right click on search.txt and enter properties. Click on the details tab and copy the file path from there. Remember to include search.txt or it won't work and it will shut down automatically. 
 ________________________________________________________
 ## Updates of the app. 
-We will inform you of the updates through the wiki's changelog post in where we will add updates. 
-
+We will inform you of the updates through the wiki's [changelog](https://github.com/geekdictionarypro/Swagbucks-Web-Search-Bot/wiki/Changelog) post in where we will add updates. 
+________________________________________________________
+## Contact us 
+For any suggestions, concerns, bug reporting, or support, contact us [here](https://forms.gle/5i9kRG6hjVaFrR8C8)
