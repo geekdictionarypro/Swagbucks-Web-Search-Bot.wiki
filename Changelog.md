@@ -2,6 +2,19 @@
 ____________________________________________________
 Expect changes to be made here from the community (you guys) and bug fixes identified. It could be a month or later for the regular updates while important updates that address issues with the app will be released as soon as possible. The link to the form for suggestions, bug fixes, and support is in the main page for the wiki. Check it out there. 
 ____________________________________________________
+## **V0.1.1** (2020-10-6) 
+**Features:** 
+* The app has a menu system with four options that include the start and end protocals 
+* Supports up to 10 terms (include 11 in the search.txt) 
+* Has the ability to ask for user permission to proceed to the next link as Swagbucks can detect the speed of searches 
+* Windows Version released! 
+* 2 web browsers supported (more coming soon, and a bug is addressed --> update to be determined) 
+**Bugs and Fixes** 
+* Identified an error where the program opens all the links at once making the search system in Swagbucks a bit suspicious 
+* Identified an error where the search.txt program cannot open as it cannot specify where the file went. 
+* Made the progress loading system a bit faster 
+* We have now installed a certificate in which allows the program to help be considered safe for some anti-viruses. 
+* We have also addressed the issue with AV companies and now are applying updates to your security software to update those defnitions. 
 ## **V0.1.0** (2020-10-4) 
 **Features:**
 * The app has a menu system with four options that include the start and end protocals 
