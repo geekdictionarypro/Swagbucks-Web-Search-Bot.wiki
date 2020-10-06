@@ -9,6 +9,7 @@ ____________________________________________________
 * Has the ability to ask for user permission to proceed to the next link as Swagbucks can detect the speed of searches 
 * Windows Version released! 
 * 2 web browsers supported (more coming soon, and a bug is addressed --> update to be determined) 
+_______
 **Bugs and Fixes** 
 * Identified an error where the program opens all the links at once making the search system in Swagbucks a bit suspicious 
 * Identified an error where the search.txt program cannot open as it cannot specify where the file went. 
@@ -22,6 +23,7 @@ ____________________________________________________
 * Has the ability to ask for user permission to proceed to the next link as Swagbucks can detect the speed of searches 
 * Windows Version released! 
 * 2 web browsers supported (more coming soon, and a bug is addressed --> update to be determined) 
+_______
 **Bugs and Fixes:**
 * Identified an error where the program opens all the links at once making the search system in Swagbucks a bit suspicious 
 * Identified an error where the search.txt program cannot open as it cannot specify where the file went. 
