@@ -2,6 +2,12 @@
 ____________________________________________________
 Expect changes to be made here from the community (you guys) and bug fixes identified. It could be a month or later for the regular updates while important updates that address issues with the app will be released as soon as possible. The link to the form for suggestions, bug fixes, and support is in the main page for the wiki. Check it out there. 
 ____________________________________________________
+## **V0.1.21** (2020-10-9) 
+**Features:* 
+- You now get to see more in-depth information about your system (ex. Windows Client - Windows 10) or (ex. Linux Client - Ubuntu 20.04 LTS) 
+- Edited some code to match the new version tag of the udapte 
+**Bugs and Fixes:** 
+- No optimizations or bugs to be fixed as of the last update (V0.1.2) 
 ## **V0.1.2** (2020-10-8) 
 **Features:** 
 * macOS Release! 
