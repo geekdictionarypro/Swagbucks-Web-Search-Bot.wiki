@@ -2,6 +2,16 @@
 ____________________________________________________
 Expect changes to be made here from the community (you guys) and bug fixes identified. It could be a month or later for the regular updates while important updates that address issues with the app will be released as soon as possible. The link to the form for suggestions, bug fixes, and support is in the main page for the wiki. Check it out there. 
 ____________________________________________________
+## **V0.1.2** (2020-10-8) 
+**Features:** 
+* macOS Release! 
+* We've now added a new menu option in our menu system (Version is now 4 and Exit is now 5) 
+______ 
+**Bugs and Fixes** 
+* The usual optimizations in our code 
+* Identified errors where the search.txt file wasn't properly detected
+* Removed the user input option of typing in continue on macOS (we might remove it for Windows as well) 
+* Identified errors where the input part of the program wasn't picking up certain phrases correctly 
 ## **V0.1.1** (2020-10-6) 
 **Features:** 
 * The app has a menu system with four options that include the start and end protocols 
