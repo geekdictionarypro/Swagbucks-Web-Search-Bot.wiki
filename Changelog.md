@@ -6,6 +6,7 @@ ____________________________________________________
 **Features:* 
 - You now get to see more in-depth information about your system (ex. Windows Client - Windows 10) or (ex. Linux Client - Ubuntu 20.04 LTS) 
 - Edited some code to match the new version tag of the udapte 
+_____
 **Bugs and Fixes:** 
 - No optimizations or bugs to be fixed as of the last update (V0.1.2) 
 ## **V0.1.2** (2020-10-8) 
