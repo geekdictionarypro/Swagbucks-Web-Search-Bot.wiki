@@ -23,7 +23,7 @@ ________________________________________________________
 ## How to get the file path for the program? 
 To get the file path, there are two ways. However, first make sure that the file named search.txt is in the same file and make sure that it is located with the application. This isn't required, but it is recommended for the app to load the search terms properly. 
 
-1. Find the search.txt file path by going to File explorer and simply going on the tab above and copy the path and paste it with the file name (i.e C:\Users\username\Desktop\search.txt). 
+1. Find the search.txt file path by going to File explorer and simply going on the tab above and copy the path and paste it with the file name (i.e C:\Users\username\Desktop\search.txt) or for macOS (hold the option key/alt key and then right click to copy path location --> make sure to include search.txt). 
 2. Right click on search.txt and enter properties. Click on the details tab and copy the file path from there. Remember to include search.txt or it won't work and it will shut down automatically. 
 ________________________________________________________
 ## What if my anti-virus deletes the program? 
