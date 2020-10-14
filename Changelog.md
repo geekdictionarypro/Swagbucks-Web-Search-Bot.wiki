@@ -5,7 +5,8 @@ ____________________________________________________
 ## **V0.1.21** (2020-10-9) 
 **Features:** 
 - You now get to see more in-depth information about your system (ex. Windows Client - Windows 10) or (ex. Linux Client - Ubuntu 20.04 LTS) 
-- Edited some code to match the new version tag of the udapte 
+- Edited some code to match the new version tag of the update 
+- Now we have the final piece of the puzzle, meet the new Linux Client! 
 _____
 **Bugs and Fixes:** 
 - No optimizations or bugs to be fixed as of the last update (V0.1.2) 
