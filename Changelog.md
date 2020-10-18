@@ -2,6 +2,15 @@
 ____________________________________________________
 Expect changes to be made here from the community (you guys) and bug fixes identified. It could be a month or later for the regular updates while important updates that address issues with the app will be released as soon as possible. The link to the form for suggestions, bug fixes, and support is in the main page for the wiki. Check it out there. 
 ____________________________________________________
+## **V0.2.01** (2020-10-17) 
+**Features:** 
+- We've now made it much more faster to search up items and allow you to now restart the search process again as you please 
+- We've now add a new option to let you use your default browser and now the two other options should be working
+- The 1st Option in the Menu in where the framework lies for you to start the program has now been re-designed. You first input your file as usual (file directory) and then you select your browser and the magic continues. 
+- Now you can see some errors in what went wrong with the file and you can proceed like normal  
+**Bugs and Fixes** 
+- Repaired the issue where the desired browser will not open and only opens the user defined browser 
+- Repaired the issue where when the program finds an illegal file directory, it will close automatically. 
 ## **V0.1.21** (2020-10-9) 
 **Features:** 
 - You now get to see more in-depth information about your system (ex. Windows Client - Windows 10) or (ex. Linux Client - Ubuntu 20.04 LTS) 
