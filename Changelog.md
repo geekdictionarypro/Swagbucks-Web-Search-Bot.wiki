@@ -2,7 +2,14 @@
 ____________________________________________________
 Expect changes to be made here from the community (you guys) and bug fixes identified. It could be a month or later for the regular updates while important updates that address issues with the app will be released as soon as possible. The link to the form for suggestions, bug fixes, and support is in the main page for the wiki. Check it out there. 
 ____________________________________________________
-## **V0.2.01** (2020-10-17) 
+## **V0.2.1** (2020-10-22) 
+**Features:** 
+- Added a new menu option which now you can check for updates without having to always go on here to find the latest updates. 
+- Optimized Chrome and Firefox Launch Sequences
+______
+**Bugs and Fixes:** 
+- Fixed the regular old bugs and stability patches 
+## **V0.2.0** (2020-10-17) 
 **Features:** 
 - We've now made it much more faster to search up items and allow you to now restart the search process again as you please 
 - We've now add a new option to let you use your default browser and now the two other options should be working
