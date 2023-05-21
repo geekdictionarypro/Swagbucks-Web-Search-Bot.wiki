@@ -8,9 +8,11 @@ ____________________________________________________
 - Unlimited Search Terms (just insert an appropriately formatted (each term in their own line) .txt file)
 - GUI-based popup for finding the .txt file 
 - GUI-based popup to warn users of browser installation
+______
 **Bugs and Fixes:** 
 - Fixed progress bar 
 - Omitted stale and buggy code 
+______
 **Future Updates:**
 - Colorize and beautify the console-based program
 - Eventual transition from a console-based program to full GUI support
@@ -22,6 +24,7 @@ ____________________________________________________
 ______
 **Bugs and Fixes:** 
 - Fixed the regular old bugs and stability patches 
+
 ## **V0.2.0** (2020-10-17) 
 **Features:** 
 - We've now made it much more faster to search up items and allow you to now restart the search process again as you please 
@@ -31,6 +34,7 @@ ______
 **Bugs and Fixes** 
 - Repaired the issue where the desired browser will not open and only opens the user defined browser 
 - Repaired the issue where when the program finds an illegal file directory, it will close automatically. 
+
 ## **V0.1.21** (2020-10-9) 
 **Features:** 
 - You now get to see more in-depth information about your system (ex. Windows Client - Windows 10) or (ex. Linux Client - Ubuntu 20.04 LTS) 
@@ -39,6 +43,7 @@ ______
 _____
 **Bugs and Fixes:** 
 - No optimizations or bugs to be fixed as of the last update (V0.1.2) 
+
 ## **V0.1.2** (2020-10-8) 
 **Features:** 
 * macOS Release! 
@@ -49,6 +54,7 @@ ______
 * Identified errors where the search.txt file wasn't properly detected
 * Removed the user input option of typing in continue on macOS (we might remove it for Windows as well) 
 * Identified errors where the input part of the program wasn't picking up certain phrases correctly 
+
 ## **V0.1.1** (2020-10-6) 
 **Features:** 
 * The app has a menu system with four options that include the start and end protocols 
@@ -63,6 +69,7 @@ _______
 * Made the progress loading system a bit faster 
 * We have now installed a certificate in which allows the program to help be considered safe for some anti-viruses. 
 * We have also addressed the issue with AV companies and now are applying updates to your security software to update those definitions. 
+
 ## **V0.1.0** (2020-10-4) 
 **Features:**
 * The app has a menu system with four options that include the start and end protocols 
