@@ -2,7 +2,7 @@
 ____________________________________________________
 Expect changes to be made here from the community (you guys) and bug fixes identified. It could be a month or later for the regular updates while important updates that address issues with the app will be released as soon as possible. The link to the form for suggestions, bug fixes, and support is in the main page for the wiki. Check it out there. 
 ____________________________________________________
-## **V0.2.1** (2023-05-20) 
+## **V2.0.0** (2023-05-20) 
 **Features:**
 - 3 Browser Support (Chrome and Firefox + Platform-Specific Browser)
 - Unlimited Search Terms (just insert an appropriately formatted (each term in their own line) .txt file)
@@ -14,6 +14,7 @@ ____________________________________________________
 **Future Updates:**
 - Colorize and beautify the console-based program
 - Eventual transition from a console-based program to full GUI support
+
 ## **V0.2.1** (2020-10-22) 
 **Features:** 
 - Added a new menu option which now you can check for updates without having to always go on here to find the latest updates. 
