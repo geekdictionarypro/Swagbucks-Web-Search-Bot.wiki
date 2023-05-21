@@ -83,4 +83,4 @@ _______
 * Identified an error where the search.txt program cannot open as it cannot specify where the file went. 
 * Made the progress loading system a bit faster 
 
-_Expect more new updates to come out soon! For more questions and or concerns, please fill out the form and/or email the programmer dunbardixie1231@tutanota.com_
+_Expect more new updates to come out soon! For more questions and or concerns, please fill out the form.
